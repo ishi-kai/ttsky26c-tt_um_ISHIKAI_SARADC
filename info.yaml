@@ -2,7 +2,7 @@
 project:
   title:        "ISHI-KAI's SAR-ADC"      # Project title
   author:       "ISHI-KAI"      # Your name
-  discord:      "ISHI-KAI"      # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
+  discord:      "noritsuna"      # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
   description:  "ISHI-KAI's SAR-ADC"      # One line description of what your project does
   language:     "Analog" # other examples include Verilog, Amaranth, VHDL, etc
   clock_hz:     0       # Clock frequency in Hz (or 0 if not applicable)
